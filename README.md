@@ -16,7 +16,7 @@
 ```bash
 docker compose up -d
 dotnet ef database update --project src/TaskManager.Infrastructure --startup-project src/TaskManager.Api
-dotnet run --project src/TaskManager.Api
+dotnet run --project src/TaskManager.Api --launch-profile https
 ```
 
 Swagger UI: https://localhost:7195/swagger
